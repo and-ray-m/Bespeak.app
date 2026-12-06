@@ -9,7 +9,7 @@
 Голосовой ввод для Mac, который работает на вашем компьютере,<br>
 учится вашей речи и хранит сказанное зашифрованным.
 
-[![Скачать для Mac](https://img.shields.io/badge/Скачать_для_Mac-1.5.1-111111?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/and-ray-m/Bespeak.app/releases/latest)
+[![Скачать для Mac](https://img.shields.io/github/v/release/and-ray-m/Bespeak.app?label=%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C&color=111111&style=for-the-badge&logo=apple&logoColor=white)](https://github.com/and-ray-m/Bespeak.app/releases/latest)
 &nbsp;
 [![Поддержать проект](https://img.shields.io/badge/Поддержать_проект-чаевые-555555?style=for-the-badge)](https://pay.cloudtips.ru/p/587746f6)
 
